@@ -5,7 +5,7 @@ place: "[IOGS](https://www.institutoptique.fr/)"
 draft: false
 ---
 
-Ce cours vise à donner les clés de compréhension de l’apprentissage automatique (Machine Learning).
+Ce cours vise à donner les clés de compréhension de l’apprentissage automatique (_Machine Learning_).
 
 - [Portail du cours](https://ecampus.paris-saclay.fr/course/view.php?id=162152) (accès restreint)
-- [Code source](https://github.com/bpesquet/mlcourse)
+- [Code source](https://github.com/bpesquet/teaching-ml)
