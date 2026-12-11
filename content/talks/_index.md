@@ -9,6 +9,8 @@ The public talks I have given, with slides as PDF files (📄) when available. M
 
 ## 2026
 
+- Table ronde [IA générative et formations ingénieur·e.s :
+Quels sens, quels usages, quels enjeux et responsabilités pour les SHS ?](https://reseau-ingenium.fr/evenements/#events-colloques) (colloque annuel du [réseau Ingenium](https://reseau-ingenium.fr/))
 - 📄 [Decision-making via evidence accumulation and metacognitive self-regulation](decision-making-self-regulation.pdf) (Journée des doctorants ENSC)
 - 📄 [Typst, a new tool for writing scientific documents](typst-intro.pdf) ([Mnemosyne](https://team.inria.fr/mnemosyne/) team meeting)
 - 📄 [A cognitively plausible architecture for a metacognitive agent](metacognitive-agent-architecture.pdf) (Nuit de la recherche ENSC)
